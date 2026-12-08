@@ -4,11 +4,17 @@
 
 ## ⬇️ Download
 
-**[Hent PDF reader 1.7 her](../../releases/latest)** (nyeste version)
+**[Hent PDF reader 1.8 her](../../releases/latest)** (nyeste version)
 
-Klik på filen `PDF-reader-1.7.dmg` under "Assets" på siden.
+Klik på filen `PDF-reader-1.8.dmg` under "Assets" på siden.
 
 Kræver macOS 14 (Sonoma) eller nyere og virker på både Apple Silicon (M1, M2, M3 …) og Intel-Mac.
+
+### In English
+
+**PDF reader** is a free Mac app that reads your PDF files aloud in Danish and English. You can also highlight text, write comments, rotate pages, choose a theme that is gentle on the eyes, make scanned documents searchable with OCR, and print with or without your notes. The app is available in English and Danish – it follows your Mac's language.
+
+**[Download PDF reader 1.8](../../releases/latest)** – click `PDF-reader-1.8.dmg` under "Assets", open it and drag **PDF reader** to the **Applications** folder. The first time, open **System Settings → Privacy & Security** and click **Open Anyway** next to PDF reader. Requires macOS 14 (Sonoma) or later.
 
 ## Installation
 
@@ -59,7 +65,9 @@ Dine indstillinger bliver bevaret, fx tema, stemmer og ElevenLabs-nøgle, og din
 - **Byg din egen arbejdsplads:** Skjul oplæsningslinjen, vælg tekst eller ikoner i sidepanelet, slå bogmærker til eller fra, og træk panelerne bredere eller smallere. De klikker på plads, når de er lige store.
 - **Fortsæt hvor du slap:** PDF'en åbner på det sted, du sidst var, og oplæsningen fortsætter, hvor den stoppede.
 - **Egne bogmærker** (⌘D) i sidepanelet, så du hurtigt kan hoppe tilbage til vigtige sider.
-- **Udskriv** (⌘P) altid i de rigtige farver – også i Læse Mode og Dark Mode – med eller uden dine overstregninger og kommentarer.
+- **Se udskriften, før du printer** (⌘P): fyld papiret, beskær tomme kanter, 2 sider pr. ark som et opslag, noter på siderne eller som liste bagest – og **hvid baggrund**, så der ikke bruges blæk på farvede eller grå baggrunde og skannerens sorte kanter. Altid i de rigtige farver, også i Læse Mode og Dark Mode.
+- **På dansk og engelsk:** Programmet følger din Macs sprog, eller du vælger selv under Indstillinger.
+- **Del PDF reader** med et link eller en QR-kode under Hjælp.
 - **Slå op:** Højreklik på et ord for at se det i macOS' ordbog.
 - **Søgning med ⌘F**, der markerer alle steder, ordet står, viser hvor mange der er, og viser dem som små streger i kanten af dokumentet.
 - **Eksportér noter** til Word, Markdown eller tekst med sidetal, markeret tekst og grupper – og **kopiér med kildehenvisning**, fx “…” (Ashworth, s. 17).
