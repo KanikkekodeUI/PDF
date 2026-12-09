@@ -90,3 +90,9 @@ Dine PDF-filer bliver på din Mac. Oplæsning med Macs egne stemmer og OCR foreg
 ## Kontakt
 
 Oplever du problemer, eller har du forslag til forbedringer? Skriv til **Kanikkekode@protonmail.com**.
+
+## Vilkår
+
+PDF reader er gratis at bruge. Programmet må ikke sælges eller lægges op andre steder uden tilladelse – del i stedet linket til denne side. Programmet leveres, som det er, uden nogen form for garanti, og brug sker på eget ansvar. Gem gerne en kopi af vigtige filer, før du redigerer dem.
+
+*Terms (English): PDF reader is free to use. It may not be sold or uploaded elsewhere without permission – share the link to this page instead. It is provided as is, without any warranty, and you use it at your own risk.*
